@@ -1,0 +1,29 @@
+# Entorno virtual y variables de entorno
+.venv/
+venv/
+.env
+.env.*
+
+# Bytecode y cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Empaquetado (pip install -e .)
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing, linters y type checkers
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Archivos temporales del sistema y editor
+*.swp
+*.swo
+*~
+.DS_Store

@@ -1,0 +1,98 @@
+[
+  {
+    "doc_id": "DOC-001",
+    "title": "Política de Licencias por Vacaciones",
+    "category": "rrhh",
+    "content": "Todo colaborador efectivo cuenta con 14 días hábiles de vacaciones anuales durante su primer año de antigüedad, incrementándose a 21 días a partir del quinto año. Las solicitudes deben cargarse en el portal de Recursos Humanos con al menos 20 días corridos de anticipación y requieren aprobación del líder directo."
+  },
+  {
+    "doc_id": "DOC-002",
+    "title": "Modalidad de Trabajo Remoto e Híbrido",
+    "category": "rrhh",
+    "content": "La compañía opera bajo esquema remoto-first para roles de ingeniería, datos e inteligencia artificial. Los equipos radicados en CABA o GBA pueden asistir de manera optativa a las oficinas los martes y jueves. Para trabajar temporalmente desde otra provincia o país por más de 15 días se debe notificar a People Operations."
+  },
+  {
+    "doc_id": "DOC-003",
+    "title": "Reintegro de Conectividad y Equipamiento",
+    "category": "rrhh",
+    "content": "Cada integrante recibe un reintegro mensual fijo por servicio de internet domiciliario y energía eléctrica presentando el comprobante antes del día 10 de cada mes. Adicionalmente, existe un presupuesto anual único para ergonomía (silla, soporte de notebook o monitor externo) sujeto a rendición con factura tipo B o C."
+  },
+  {
+    "doc_id": "DOC-004",
+    "title": "Control de Acceso y Autenticación Multifactor (MFA)",
+    "category": "seguridad",
+    "content": "El uso de autenticación multifactor (MFA) mediante aplicación TOTP o llave física FIDO2 es obligatorio en todas las cuentas corporativas, incluyendo correo, repositorios Git, consolas cloud y VPN. Las contraseñas deben tener un mínimo de 14 caracteres y rotarse únicamente ante sospecha de compromiso."
+  },
+  {
+    "doc_id": "DOC-005",
+    "title": "Uso de VPN Corporativa y Redes Públicas",
+    "category": "seguridad",
+    "content": "Al conectarse desde redes Wi-Fi públicas o compartidas es obligatorio activar el túnel cifrado WireGuard corporativo antes de acceder a entornos internos de staging o bases de datos. Está prohibido exponer puertos de bases de datos a internet sin lista de IPs autorizadas."
+  },
+  {
+    "doc_id": "DOC-006",
+    "title": "Protocolo de Respuesta ante Incidentes de Seguridad",
+    "category": "seguridad",
+    "content": "Ante phishing sospechoso, pérdida de laptop o filtración de credenciales, el colaborador debe reportar el incidente en el canal de Security Operations dentro de los primeros 30 minutos. El equipo de SecOps revoca tokens activos, aísla el dispositivo y emite credenciales nuevas en menos de 2 horas."
+  },
+  {
+    "doc_id": "DOC-007",
+    "title": "Soporte Técnico Interno y SLA de Mesa de Ayuda",
+    "category": "soporte",
+    "content": "La mesa de ayuda IT atiende tickets de lunes a viernes de 09:00 a 18:00 ART. Los incidentes críticos que impiden trabajar (falla de sistema operativo, bloqueo de cuenta o rotura de equipo) tienen un SLA de primera respuesta de 30 minutos; las solicitudes de software o permisos tienen un SLA de 24 horas hábiles."
+  },
+  {
+    "doc_id": "DOC-008",
+    "title": "Onboarding Técnico para Nuevos Desarrolladores",
+    "category": "ingenieria",
+    "content": "Durante la primera semana, el nuevo desarrollador recibe acceso a GitHub Enterprise, entornos de desarrollo local con Docker y guías de arquitectura. Debe completar el primer pull request guiado antes del viernes de su segunda semana y asistir a la sesión de revisión de estándares de código y testing."
+  },
+  {
+    "doc_id": "DOC-009",
+    "title": "Estándares de Code Review y Cobertura de Tests",
+    "category": "ingenieria",
+    "content": "Todo cambio en producción debe pasar por un pull request aprobado por al menos dos pares, con checks automáticos de linting, tipado estático y suite de tests unitarios en verde. La cobertura mínima exigida para módulos críticos de negocio y pipelines de datos es del 80%."
+  },
+  {
+    "doc_id": "DOC-010",
+    "title": "Gestión de Secretos y Variables de Entorno",
+    "category": "ingenieria",
+    "content": "Queda estrictamente prohibido subir claves API, tokens o archivos .env a los repositorios de código. Todos los secretos deben almacenarse en el gestor centralizado de secretos y cargarse en tiempo de ejecución mediante variables de entorno inyectadas por el orquestador."
+  },
+  {
+    "doc_id": "DOC-011",
+    "title": "Facturación a Clientes y Ciclo de Cobranza",
+    "category": "finanzas",
+    "content": "Las facturas por servicios mensuales se emiten entre el día 1 y el día 5 hábil de cada mes con vencimiento a 30 días corridos. Ante atrasos mayores a 10 días posteriores al vencimiento, el área de Administración envía un recordatorio formal y coordina el seguimiento con el account manager."
+  },
+  {
+    "doc_id": "DOC-012",
+    "title": "Rendición de Viáticos y Viajes Corporativos",
+    "category": "finanzas",
+    "content": "Los gastos de traslado, alojamiento y comidas en viajes laborales deben rendirse dentro de los 7 días hábiles posteriores al regreso adjuntando comprobantes fiscales válidos. No se reintegran consumos sin ticket ni gastos personales fuera del tope diario aprobado."
+  },
+  {
+    "doc_id": "DOC-013",
+    "title": "Gobierno de Datos y Privacidad de Clientes (PII)",
+    "category": "compliance",
+    "content": "Los datos personales identificables (DNI, CUIT, correo electrónico, teléfono y domicilio) deben permanecer cifrados en reposo y en tránsito. Antes de utilizar conjuntos de datos productivos para entrenar o evaluar modelos de IA, es obligatorio anonimizar o seudonimizar todos los campos sensibles."
+  },
+  {
+    "doc_id": "DOC-014",
+    "title": "Uso Responsable de Modelos de Lenguaje (LLM) Externos",
+    "category": "compliance",
+    "content": "Está prohibido pegar código propietario confidencial, contratos de clientes o datos personales en interfaces públicas de LLMs sin acuerdo empresarial de no retención de datos. Para tareas internas se deben utilizar únicamente los endpoints corporativos auditados con logging deshabilitado para entrenamiento."
+  },
+  {
+    "doc_id": "DOC-015",
+    "title": "Guardias Pasivas de Producción (On-Call)",
+    "category": "operaciones",
+    "content": "Las guardias pasivas rotan semanalmente entre ingenieros senior de plataforma y backend. El ingeniero de guardia debe acusar recibo de alertas severas (P1) en menos de 15 minutos y recibe un adicional fijo en su liquidación mensual más horas compensatorias en caso de intervención nocturna."
+  },
+  {
+    "doc_id": "DOC-016",
+    "title": "Evaluación de Desempeño y Plan de Carrera",
+    "category": "rrhh",
+    "content": "Las revisiones de desempeño se realizan semestralmente en marzo y septiembre combinando autoevaluación, feedback de pares y objetivos técnicos acordados con el manager. Los resultados definen promociones de seniority y ajustes salariales por mérito."
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "query_id": "Q-001",
+    "query": "¿Cuántos días de vacaciones tengo durante mi primer año?",
+    "expected_doc_ids": ["DOC-001"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-002",
+    "query": "¿Puedo trabajar desde otra provincia de forma remota?",
+    "expected_doc_ids": ["DOC-002"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-003",
+    "query": "¿Cómo pido el reintegro de internet y silla ergonómica?",
+    "expected_doc_ids": ["DOC-003"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-004",
+    "query": "¿Es obligatorio usar autenticación multifactor MFA en las cuentas?",
+    "expected_doc_ids": ["DOC-004"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-005",
+    "query": "¿Qué protocolo VPN debo activar en redes Wi-Fi públicas?",
+    "expected_doc_ids": ["DOC-005"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-006",
+    "query": "¿En cuánto tiempo debo reportar si perdí la laptop o sufrí phishing?",
+    "expected_doc_ids": ["DOC-006"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-007",
+    "query": "¿Cuál es el horario y SLA de la mesa de ayuda IT?",
+    "expected_doc_ids": ["DOC-007"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-008",
+    "query": "¿Qué debe completar un desarrollador nuevo en su onboarding?",
+    "expected_doc_ids": ["DOC-008"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-009",
+    "query": "¿Cuál es la cobertura mínima de tests unitarios para un pull request?",
+    "expected_doc_ids": ["DOC-009"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-010",
+    "query": "¿Puedo subir un archivo .env con claves API al repositorio?",
+    "expected_doc_ids": ["DOC-010"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-011",
+    "query": "¿Cuándo vencen las facturas mensuales emitidas a clientes?",
+    "expected_doc_ids": ["DOC-011"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-012",
+    "query": "¿Qué plazo tengo para rendir comprobantes de viáticos de viaje?",
+    "expected_doc_ids": ["DOC-012"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-013",
+    "query": "¿Se pueden usar datos personales PII sin anonimizar para entrenar modelos?",
+    "expected_doc_ids": ["DOC-013"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-014",
+    "query": "¿Está permitido pegar código confidencial en chats públicos de LLMs?",
+    "expected_doc_ids": ["DOC-014"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-015",
+    "query": "¿Cómo funcionan las guardias on-call y las alertas P1?",
+    "expected_doc_ids": ["DOC-015"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-016",
+    "query": "¿En qué meses se hacen las evaluaciones de desempeño?",
+    "expected_doc_ids": ["DOC-016"],
+    "query_type": "in_scope"
+  },
+  {
+    "query_id": "Q-017",
+    "query": "¿Cuál es la receta tradicional de chipá almidón misionero?",
+    "expected_doc_ids": [],
+    "query_type": "out_of_scope"
+  },
+  {
+    "query_id": "Q-018",
+    "query": "¿A qué hora juega la selección argentina el próximo partido?",
+    "expected_doc_ids": [],
+    "query_type": "out_of_scope"
+  },
+  {
+    "query_id": "Q-019",
+    "query": "¿Cuál es la temperatura de ebullición del nitrógeno líquido?",
+    "expected_doc_ids": [],
+    "query_type": "out_of_scope"
+  },
+  {
+    "query_id": "Q-020",
+    "query": "¿Qué tarjeta gráfica conviene para jugar Cyberpunk en 4K?",
+    "expected_doc_ids": [],
+    "query_type": "out_of_scope"
+  }
+]
