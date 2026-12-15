@@ -100,7 +100,7 @@ $$\Vert{}v\Vert{}_2 = \sqrt{\sum_{i=1}^{n} v_i^2}$$
 - **Por qué se normaliza cada vector:** Un fragmento largo acumula más palabras que una pregunta corta, por lo que su vector tiene una magnitud mayor simplemente por extensión. Dividir cada fila por su norma L2 proyecta todos los vectores sobre una hiperesfera de radio `1.0`, haciendo que únicamente importe su **dirección** (el significado).
 - **Similitud coseno como producto punto:** La similitud coseno mide el ángulo entre dos vectores $A$ y $B$:
 
-$$\text{similitud\_coseno}(A, B) = \frac{A \cdot B}{\Vert{}A\Vert{}_2 \Vert{}B\Vert{}_2}$$
+$$\text{similitud coseno}(A, B) = \frac{A \cdot B}{\|A\|_2 \|B\|_2}$$
 
 Cuando ambos vectores tienen norma $\Vert{}A\Vert{}_2 = 1$ y $\Vert{}B\Vert{}_2 = 1$, el denominador vale `1` y la similitud coseno se reduce a un simple producto matricial ($A \cdot B$), acelerando las búsquedas en CPU.
 - **Estabilidad numérica y precisión:** Si un texto queda sin términos válidos tras el preprocesamiento, su norma es `0`. La expresión `np.where(norms > 1e-12, norms, 1.0)` sustituye divisores nulos por `1.0` para devolver un vector de ceros en lugar de producir errores `NaN` (*Not a Number*). Además, toda matriz se convierte a `np.float32` (precisión simple de 32 bits), consumiendo exactamente la mitad de RAM que el `float64` estándar.
